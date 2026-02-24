@@ -1,0 +1,17 @@
+{
+    "name": "Career Compass",
+    "short_name": "Career",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#FFE902",
+    "theme_color": "#FFE902",
+    "orientation": "portrait-primary",
+    "icons": [
+      {
+        "src": "/img/pikachu2.png",
+        "type": "image/png",
+        "sizes": "70X72"
+      }      
+    ]
+  }
+  
